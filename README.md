@@ -11,6 +11,10 @@ Escribe macros largos, compártelos con otros jugadores y ten a mano los de todo
 > [!NOTE]
 > **[Descargar la versión 1.0.4](https://github.com/kiljaiden/WargamesMacros/releases/latest)**
 
+<p align="center">
+  <img src="captura.png" alt="Wargames Macros en el juego" width="900">
+</p>
+
 ## Funciones
 
 ### Editor
