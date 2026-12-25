@@ -1,0 +1,22 @@
+## Interface: 30300
+## Title: |cffd4a017Wargames|r Macros
+## Notes: Editor de macros sin límite de caracteres, compartir macros y ver los macros de tus otros personajes.
+## Notes-esES: Editor de macros sin límite de caracteres, compartir macros y ver los macros de tus otros personajes.
+## Notes-esMX: Editor de macros sin límite de caracteres, compartir macros y ver los macros de tus otros personajes.
+## Author: Don Arequipa - Líder de la Comunidad Wargames
+## X-License: Todos los derechos reservados (ver LICENCIA.txt)
+## X-Copyright: Copyright (c) 2026 Don Arequipa - Líder de la Comunidad Wargames
+## X-Dedicatoria: Creado por Don Arequipa - Líder de la Comunidad Wargames
+## Version: 1.0.4
+## IconTexture: Interface\AddOns\WargamesMacros\Media\Logo
+## SavedVariables: WargamesMacrosDB
+
+Canal.lua
+Core.lua
+Largos.lua
+Compartir.lua
+UI\Letra.lua
+UI\Tema.lua
+UI\Iconos.lua
+UI\Ventana.lua
+UI\Dialogos.lua
