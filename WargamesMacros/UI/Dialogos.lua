@@ -11,6 +11,7 @@ local T = A.Tema
 
 -- (1.0.3) letra de todas las ventanas (UI/Letra.lua): WargamesMacrosDB.letra = { font, letra }
 A.Letra = ns.Letra
+A.Letra.escalaPropia = { leer = function() return A.db and A.db.escala or 1 end, poner = function(v) A.db.escala = v; if WargamesMacrosFrame then WargamesMacrosFrame:SetScale(v) end end }
 A.Letra:Init(function()
 	if not A.db then return nil end
 	A.db.letra = A.db.letra or {}

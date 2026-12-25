@@ -6,10 +6,10 @@
 
 Escribe macros largos, compártelos con otros jugadores y ten a mano los de todos tus personajes.
 
-![versión](https://img.shields.io/badge/versión-1.0.4-blue) ![WoW](https://img.shields.io/badge/WoW-3.3.5a-orange) ![idioma](https://img.shields.io/badge/idioma-español-green)
+![versión](https://img.shields.io/badge/versión-1.0.5-blue) ![WoW](https://img.shields.io/badge/WoW-3.3.5a-orange) ![idioma](https://img.shields.io/badge/idioma-español-green)
 
 > [!NOTE]
-> **[Descargar la versión 1.0.4](https://github.com/kiljaiden/WargamesMacros/releases/latest)**
+> **[Descargar la versión 1.0.5](https://github.com/kiljaiden/WargamesMacros/releases/latest)**
 
 <p align="center">
   <img src="captura.png" alt="Wargames Macros en el juego" width="900">

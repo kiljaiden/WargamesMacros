@@ -7,7 +7,7 @@
 ## X-License: Todos los derechos reservados (ver LICENCIA.txt)
 ## X-Copyright: Copyright (c) 2026 Don Arequipa - Líder de la Comunidad Wargames
 ## X-Dedicatoria: Creado por Don Arequipa - Líder de la Comunidad Wargames
-## Version: 1.0.4
+## Version: 1.0.5
 ## IconTexture: Interface\AddOns\WargamesMacros\Media\Logo
 ## SavedVariables: WargamesMacrosDB
 
