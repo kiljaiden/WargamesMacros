@@ -64,6 +64,6 @@ Texto completo en [LICENCIA.txt](LICENCIA.txt).
 
 ---
 
-**Creado por Don Arequipa**, líder de la Comunidad Wargames. [Canal de YouTube](https://www.youtube.com/@Comunidad-Wargames)
+**Creado por Don Arequipa** (KilJaiden), líder de la Comunidad Wargames. [Canal de YouTube](https://www.youtube.com/@Comunidad-Wargames)
 
 <sub>Proyecto de fans, no oficial. World of Warcraft pertenece a Blizzard Entertainment.</sub>
